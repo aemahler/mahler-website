@@ -1,6 +1,8 @@
-# Anthony Mahler — Translation & Editing / Übersetzung & Lektorat
+# Anthony Mahler — Translation & Editing / Writing & Coaching
 
 > German–English translator and editor based in Basel, Switzerland. Translation, editing, copyediting, and proofreading for the humanities, social sciences, arts, and museums: books, exhibition catalogues, scholarly essays, journal articles, and grant applications. Working since 2015 with German-speaking authors, academic presses, art publishers, museums, and universities in Switzerland, Germany, Austria, and internationally.
+
+The site has two parts: Translation & Editing for the humanities, arts, and museums (https://anthonymahler.ch/, English at https://anthonymahler.ch/en/), and Writing & Coaching for the sciences (https://anthonymahler.ch/writing/).
 
 ## Services
 
@@ -38,6 +40,17 @@ University of Chicago Press, Cambridge University Press, Yale University Press, 
 - Does he work outside Switzerland? Yes, with authors and publishers internationally.
 - How does a project start? Usually with a sample translation of two to three pages.
 
+## Writing & Coaching (sciences)
+
+https://anthonymahler.ch/writing/ — writing support for scientists: BA and MA students, doctoral candidates, researchers, and departments.
+
+- One-to-one writing coaching: BA, MA, and PhD theses, research articles, grant proposals, writing with AI.
+- Workshops for departments, labs, and graduate schools: scientific writing; AI and scientific writing.
+- Writing retreats: organization, coaching, and input sessions.
+- Developmental editing in English for the sciences: research articles and grant proposals, including texts by nonnative English speakers and drafts written with AI.
+
+Courses taught: Scientific Writing (Biozentrum, University of Basel); Scientific Writing and Presenting (University of Bern); AI and Scientific Writing (Swiss Tropical and Public Health Institute, University of Basel); Writing Retreats (University of Basel); Speaking and Writing (University of Basel); one-to-one writing coaching.
+
 ## About
 
 PhD in Germanic studies, University of Chicago (2014); BA, University of Pennsylvania. Postdoctoral positions in Tübingen and Zurich; research grants from the SNSF, the Mellon Foundation, and the Fulbright Program. Teaches at the Language Center of the University of Basel; based in Basel since 2012.
@@ -45,4 +58,4 @@ PhD in Germanic studies, University of Chicago (2014); BA, University of Pennsyl
 ## Contact
 
 - Email: anthony.mahler@gmail.com
-- Website: https://anthonymahler.ch/ (Deutsch), https://anthonymahler.ch/en/ (English)
+- Website: https://anthonymahler.ch/ (Deutsch), https://anthonymahler.ch/en/ (English), https://anthonymahler.ch/writing/ (Writing & Coaching, English)

@@ -1,9 +1,15 @@
 # anthonymahler.ch
 
-The website of Anthony Mahler, translator and editor: one page in German
-(`index.html`, the main page at anthonymahler.ch) and the same page in English
-(`en/index.html`, at anthonymahler.ch/en/). There is no build step: open
-either file in a browser and it works.
+The website of Anthony Mahler, in two parts that link to each other at the
+top of every page:
+
+- **Translation & Editing** (humanities, arts, museums): one page in German
+  (`index.html`, the main page at anthonymahler.ch) and the same page in
+  English (`en/index.html`, at anthonymahler.ch/en/).
+- **Writing & Coaching** (sciences): one page in English
+  (`writing/index.html`, at anthonymahler.ch/writing/).
+
+There is no build step: open any of these files in a browser and it works.
 
 ## What's where
 
@@ -11,20 +17,22 @@ either file in a browser and it works.
 | --- | --- |
 | `index.html` | The German page (main page): text and the scrolling cover bands |
 | `en/index.html` | The English page (same layout, English text) |
+| `writing/index.html` | The Writing & Coaching page (sciences), in English |
 | `de/index.html` | Forwards the old `/de/` address to the main page |
 | `css/site.css`, `js/site.js` | Design and cover-band behaviour, shared by both pages |
 | `CNAME` | Tells GitHub Pages the site's domain, anthonymahler.ch |
 | `images/covers/` | Book covers, named `band1-01.jpg`, `band1-02.jpg`, … by row and position |
 | `images/portrait.jpg` | Portrait for the About section |
 | `images/icons/`, `favicon.ico` | The ampersand browser-tab and home-screen icons |
-| `images/og-image-de.jpg`, `images/og-image.jpg` | The preview images (German, English) shown when the link is shared |
+| `images/og-image-de.jpg`, `images/og-image.jpg`, `images/og-image-writing.jpg` | The preview images (German, English, Writing & Coaching) shown when the link is shared |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Help search engines and AI assistants find and describe the site |
 | `PROJECT-BRIEF.md` | The design brief |
 
 ## Changing things
 
 Text and covers live in `index.html` (German) and `en/index.html` (English).
-**Make every change in both files.** The cover lines are the same in both,
+**Make every change in both files.** The Writing & Coaching page,
+`writing/index.html`, has no German twin yet, so it is changed on its own. The cover lines are the same in both,
 except that image paths in the English page start with `../`. On GitHub,
 open a file and click the pencil icon to edit it in the browser.
 
@@ -36,6 +44,13 @@ open a file and click the pencil icon to edit it in the browser.
 - **Change where a cover links:** edit the `href="…"` on that line.
 - **Text:** the Services, About and Contact sections are marked with
   comments such as `<!-- ── Services ── -->`.
+- **Writing & Coaching page:** its sections are marked the same way
+  (`<!-- ── Services ── -->`, `Writing and AI`, `Teaching`, `About`,
+  `Contact`). The example draft at the top, with the pencil comments, is
+  the block marked `<!-- ── A draft, mid-conversation ── -->`.
+- **The two links at the top of every page** (Translation & Editing /
+  Writing & Coaching) are the `<nav class="practice-switch">` block in each
+  of the three pages.
 - **Scrolling speed:** in `js/site.js`, `const DRIFT_SPEED = 17;`
   (pixels per second; lower is slower).
 
